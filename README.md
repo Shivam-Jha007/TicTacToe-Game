@@ -38,15 +38,6 @@ src/
     └── InvalidMoveException.java
 ```
 
-## How to Compile & Run
-
-```bash
-# Compile
-javac -d out -sourcepath src src/app/Main.java
-
-# Run
-java -cp out app.Main
-```
 
 ## Gameplay
 
