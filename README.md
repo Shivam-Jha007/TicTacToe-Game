@@ -97,5 +97,7 @@ Call `.addPlayer(...)` additional times in the Builder.
 
 To run The game use:
 
-javac -d out -sourcepath src src/app/MainGUI.java
+javac -d out -sourcepath src src/app/MainGUI.java                                                                          
+
+
 java -cp out app.MainGUI
